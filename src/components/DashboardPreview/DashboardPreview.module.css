@@ -1,0 +1,165 @@
+.section {
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 64px;
+  align-items: center;
+}
+
+/* Left panel */
+.leftPanel {}
+.featureList { display: flex; flex-direction: column; gap: 12px; margin-bottom: 36px; }
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+.featureItemIcon {
+  width: 36px; height: 36px;
+  border-radius: 10px;
+  background: var(--glass-bg-2);
+  border: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+.ctaRow { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* Dashboard mockup */
+.dashMockup {
+  background: var(--brand-navy-2);
+  border: 1px solid var(--glass-border-2);
+  border-radius: 24px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow:
+    0 40px 100px rgba(0,0,0,0.5),
+    0 0 0 1px rgba(255,255,255,0.04),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+/* Top cards */
+.topCards { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 12px; }
+.topCard {
+  padding: 16px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+}
+.topCardMain {
+  background: linear-gradient(135deg, rgba(245,166,35,0.08) 0%, rgba(255,140,66,0.05) 100%);
+  border-color: rgba(245,166,35,0.2);
+}
+.topCardSmall { padding: 16px; background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 16px; }
+.topCardLabel { font-size: 0.68rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+.topCardValue {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 4px;
+}
+.topCardValueSm { font-size: 1.125rem !important; }
+.topCardChange { font-size: 0.72rem; font-weight: 600; display: flex; gap: 4px; }
+.upText { color: var(--brand-emerald); }
+.upPct { color: var(--text-muted); }
+
+/* Mini chart */
+.miniChart {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 32px;
+  margin-top: 12px;
+}
+.miniBar { flex: 1; border-radius: 2px 2px 0 0; min-height: 2px; transition: height 0.5s; }
+
+/* Portfolio card */
+.portfolioCard {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 16px;
+}
+.portfolioHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.portfolioTitle { font-size: 0.85rem; font-weight: 700; color: var(--text-primary); }
+.portfolioAction { font-size: 0.75rem; color: var(--brand-gold); font-weight: 600; cursor: pointer; }
+.portfolioItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--glass-border);
+}
+.portfolioItem:last-child { border: none; }
+.portfolioColorDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.portfolioInfo { flex: 1; }
+.portfolioName { font-size: 0.8rem; font-weight: 600; color: var(--text-primary); margin-bottom: 2px; }
+.portfolioUnits { font-size: 0.68rem; color: var(--text-muted); }
+.portfolioRight { text-align: right; }
+.portfolioValue { font-size: 0.82rem; font-weight: 700; color: var(--text-primary); margin-bottom: 2px; }
+.portfolioGain { font-size: 0.72rem; font-weight: 700; }
+
+/* Transaction card */
+.txCard {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 16px;
+}
+.txHeader { font-size: 0.85rem; font-weight: 700; color: var(--text-primary); margin-bottom: 12px; }
+.txItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.txItem:last-child { border: none; }
+.txIcon {
+  width: 32px; height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+.txIconGreen { background: rgba(0,200,150,0.1); border: 1px solid rgba(0,200,150,0.2); }
+.txIconGold { background: rgba(245,166,35,0.1); border: 1px solid rgba(245,166,35,0.2); }
+.txInfo { flex: 1; }
+.txName { font-size: 0.78rem; font-weight: 600; color: var(--text-primary); margin-bottom: 3px; }
+.txMeta { display: flex; align-items: center; gap: 6px; }
+.txType { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.04em; padding: 1px 6px; border-radius: 4px; }
+.txTypeBuy { background: rgba(245,166,35,0.15); color: var(--brand-gold); }
+.txTypeSell { background: rgba(255,77,106,0.15); color: var(--brand-red); }
+.txTypeIncome { background: rgba(0,200,150,0.15); color: var(--brand-emerald); }
+.txUnits { font-size: 0.62rem; color: var(--text-muted); }
+.txRight { text-align: right; }
+.txAmount { font-size: 0.82rem; font-weight: 700; margin-bottom: 2px; }
+.txTime { font-size: 0.65rem; color: var(--text-muted); }
+
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: 1fr; gap: 40px; }
+  .topCards { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .topCards { grid-template-columns: 1fr; }
+  .dashMockup { padding: 14px; }
+}
